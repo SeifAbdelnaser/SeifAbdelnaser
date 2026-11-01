@@ -3,8 +3,8 @@
 # Hi there, I'm Seif Abdelnaser 👋
 ### Cloud & System Administrator 
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://http://linkedin.com/in/seif-abdelnaser-7a3b03226)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://https://github.com/SeifAbdelnaser)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/seif-abdelnaser-7a3b03226)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SeifAbdelnaser)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seifabdelnaser55@gmail.com)
 
 </div>
