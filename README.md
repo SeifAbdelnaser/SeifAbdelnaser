@@ -19,7 +19,7 @@
 I work in IT and I am building toward cloud and infrastructure engineering. My hands-on work is Microsoft Azure, Red Hat Enterprise Linux administration and Windows Server.
 
 - 🎓 **Graduation project:** a full Azure environment with Windows Server 2022 domain controllers, Ubuntu Server, Active Directory, DNS, Group Policy, Samba and an Nginx reverse proxy.
-- 📚 **Training and study:** RHCSA, AWS Cloud Practitioner and VMware virtualization.
+- 📚 **Training and study:** Red Hat Linux, AWS Cloud and VMware virtualization.
 - 🎯 **Next step:** cloud engineer and system administration roles.
 
 ---
@@ -52,9 +52,9 @@ I work in IT and I am building toward cloud and infrastructure engineering. My h
 
 ### 🎓 Learning & Training
 
-![RHCSA](https://img.shields.io/badge/RHCSA-In_progress-6e7681?style=for-the-badge&logo=redhat&logoColor=white)
+![Red Hat Linux](https://img.shields.io/badge/Red_Hat_Linux-Studying-6e7681?style=for-the-badge&logo=redhat&logoColor=white)
 ![Microsoft AZ-104](https://img.shields.io/badge/Microsoft_AZ--104-Course_completed-6e7681?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![AWS Cloud Practitioner](https://img.shields.io/badge/AWS_Cloud_Practitioner-Studying-6e7681?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![AWS Cloud](https://img.shields.io/badge/AWS_Cloud-Studying-6e7681?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![VMware virtualization](https://img.shields.io/badge/VMware_Virtualization-Learning-6e7681?style=for-the-badge&logo=vmware&logoColor=white)
 
 ---
