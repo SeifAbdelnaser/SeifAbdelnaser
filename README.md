@@ -3,9 +3,19 @@
 # Hi there, I'm Seif Abdelnaser 👋
 ### Cloud & System Administrator 
 
+</div>
+
+### 📦 Projects
+
+- **[Cloud-Native Infrastructure on Microsoft Azure](https://github.com/SeifAbdelnaser/Cloud-Native-Infrastructure-on-Microsoft-Azure-Final-Graduation-Project)** - Windows Server 2022 and Ubuntu Server on Azure: Active Directory, Nginx reverse proxy with load balancing, Docker, Samba file services and automated backups.
+- **[Red Hat Enterprise Linux Labs](https://github.com/SeifAbdelnaser/RedHat-Linux-Labs)** - RHCSA-level RHEL 10 labs: users and groups, services and journalctl, processes and SSH, networking, firewalld, and Bash scripting.
+
+<div align="center">
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/seif-abdelnaser-7a3b03226)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SeifAbdelnaser)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seifabdelnaser55@gmail.com)
+
 
 </div>
 
