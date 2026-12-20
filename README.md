@@ -19,7 +19,7 @@
 I work in IT and I am building toward cloud and infrastructure engineering. My hands-on work is Microsoft Azure, Red Hat Enterprise Linux administration and Windows Server.
 
 - 🎓 **Graduation project:** a full Azure environment with Windows Server 2022 domain controllers, Ubuntu Server, Active Directory, DNS, Group Policy, Samba and an Nginx reverse proxy.
-- 📚 **Studying now:** Red Hat System Administration II, AWS Cloud Practitioner and VMware virtualization.
+- 📚 **Training and study:** Red Hat System Administration II at Mahara Tech, AWS Cloud Practitioner and VMware virtualization.
 - 🎯 **Next step:** cloud engineer and system administration roles.
 
 ---
@@ -50,14 +50,14 @@ I work in IT and I am building toward cloud and infrastructure engineering. My h
 
 ---
 
-### 📜 Certifications & Learning
+### 🎓 Learning & Training
 
-![Red Hat System Administration I](https://img.shields.io/badge/Red_Hat_System_Administration_I-Completed-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
-![Red Hat System Administration II](https://img.shields.io/badge/Red_Hat_System_Administration_II-In_progress-6e7681?style=for-the-badge&logo=redhat&logoColor=white)
+![Red Hat System Administration I](https://img.shields.io/badge/Red_Hat_System_Administration_I-Mahara_Tech-6e7681?style=for-the-badge&logo=redhat&logoColor=white)
+![Red Hat System Administration II](https://img.shields.io/badge/Red_Hat_System_Administration_II-Mahara_Tech-6e7681?style=for-the-badge&logo=redhat&logoColor=white)
 ![AWS Cloud Practitioner](https://img.shields.io/badge/AWS_Cloud_Practitioner-Studying-6e7681?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![VMware virtualization](https://img.shields.io/badge/VMware_Virtualization-Learning-6e7681?style=for-the-badge&logo=vmware&logoColor=white)
 
-Red Hat System Administration I is finished and I am on Administration II now. AWS and VMware are study tracks, not certifications yet.
+Everything above is training and study, not certification: I have not sat any certification exam. The two Red Hat administration courses were taken at Mahara Tech, ITIDA's training platform, not at Red Hat. AWS Cloud Practitioner is a study track and VMware is self-study.
 
 ---
 
