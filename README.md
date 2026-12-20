@@ -52,7 +52,7 @@ I work in IT and I am building toward cloud and infrastructure engineering. My h
 
 ### 🎓 Learning & Training
 
-![Red Hat Linux](https://img.shields.io/badge/Red_Hat_Linux-Studying-6e7681?style=for-the-badge&logo=redhat&logoColor=white)
+![Red Hat Linux](https://img.shields.io/badge/Red_Hat_Linux-Course_completed-6e7681?style=for-the-badge&logo=redhat&logoColor=white)
 ![Microsoft AZ-104](https://img.shields.io/badge/Microsoft_AZ--104-Course_completed-6e7681?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![AWS Cloud](https://img.shields.io/badge/AWS_Cloud-Studying-6e7681?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![VMware virtualization](https://img.shields.io/badge/VMware_Virtualization-Learning-6e7681?style=for-the-badge&logo=vmware&logoColor=white)
